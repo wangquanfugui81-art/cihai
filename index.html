@@ -1,0 +1,584 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>词海跃迁 · 傲娇考官词汇量测试</title>
+<meta name="description" content="10 题自适应测词汇量，傲娇考官小词全程毒舌点评。">
+<style>:root{--hatch-widget-bg:#fff;--hatch-widget-surface:#fff;--hatch-widget-surface-muted:#f2f5f8;--hatch-widget-text:#1f2a37;--hatch-widget-muted:#7a8699;--hatch-widget-border:#e3e8ef;--hatch-widget-accent:#58cc02;--hatch-widget-on-accent:#fff;--hatch-widget-focus:#1cb0f6;--hatch-widget-shadow:rgba(0,0,0,.15)}body{margin:0;padding:12px;background:#eef3f7;font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif}</style>
+<script>window.hatchWidget={getState:function(d){try{var s=localStorage.getItem('cihai-state');return s?JSON.parse(s):JSON.parse(JSON.stringify(d))}catch(e){return JSON.parse(JSON.stringify(d))}},setState:function(s){try{localStorage.setItem('cihai-state',JSON.stringify(s))}catch(e){}}};</script>
+</head>
+<body>
+<style>
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+  .duo{--green:#58cc02;--green-d:#46a302;--ink:#1f2a37;--mut:#7a8699;--line:#e3e8ef;--red:#ff4b4b;--gold:#ffc800;--blue:#1cb0f6;
+    font-family:inherit;color:var(--ink);max-width:430px;margin:0 auto;border-radius:24px;overflow:hidden;
+    background:linear-gradient(180deg,#eaf7ff 0%,#f4fbf0 46%,#fffdf4 100%);border:1px solid var(--line);box-shadow:0 10px 30px rgba(31,42,55,.14)}
+  html[data-theme="dark"] .duo{--ink:#eef3f8;--mut:#9fb0c3;--line:#2c3a4a;background:linear-gradient(180deg,#10202f 0%,#12261c 52%,#1d1c12 100%)}
+  .duo .pad{padding:16px 18px 18px}
+  .duo .top{display:flex;align-items:center;gap:10px}
+  .duo .logo{font-weight:900;font-size:17px;letter-spacing:.02em}
+  .duo .logo span{color:var(--green-d)}
+  html[data-theme="dark"] .duo .logo span{color:var(--green)}
+  .duo .chip{margin-left:auto;display:flex;gap:7px}
+  .duo .pill{display:flex;align-items:center;gap:5px;background:rgba(255,200,0,.18);border:1.5px solid rgba(255,200,0,.55);color:inherit;border-radius:99px;padding:4px 10px;font-size:12.5px;font-weight:800}
+  .duo .pill.blue{background:rgba(28,176,246,.14);border-color:rgba(28,176,246,.5)}
+  .duo .prog{display:flex;align-items:center;gap:10px;margin-top:14px}
+  .duo .track{flex:1;height:16px;border-radius:99px;background:rgba(122,134,153,.22);overflow:hidden}
+  .duo .fill{height:100%;border-radius:99px;background:linear-gradient(90deg,#7ee82e,var(--green));box-shadow:inset 0 -4px 0 rgba(0,0,0,.12);transition:width .5s cubic-bezier(.2,.9,.3,1.2)}
+  .duo .pct{font-size:13px;font-weight:800;color:var(--mut);min-width:38px;text-align:right}
+  .duo .stage{display:flex;align-items:flex-start;gap:8px;margin-top:14px;min-height:122px}
+  .duo .bubble{flex:1;position:relative;background:#fff;color:#1f2a37;border:2px solid var(--line);border-radius:18px;padding:12px 14px;font-size:15px;line-height:1.5;font-weight:600;box-shadow:0 3px 0 var(--line)}
+  html[data-theme="dark"] .duo .bubble{background:#1b2a38;color:#eef3f8}
+  .duo .bubble:after{content:"";position:absolute;right:-9px;top:34px;width:14px;height:14px;background:inherit;border-top:2px solid var(--line);border-right:2px solid var(--line);transform:rotate(45deg);border-top-right-radius:4px}
+  .duo .bubble .tag2{display:inline-block;font-size:11px;font-weight:900;letter-spacing:.08em;color:#46a302;background:#e6f7d9;border-radius:99px;padding:2px 8px;margin-bottom:6px}
+  .duo .bubble .small{display:block;margin-top:5px;font-size:13px;font-weight:500;color:var(--mut)}
+  .duo .girl{flex:0 0 auto;width:106px;text-align:center}
+  .duo .girl svg{width:104px;height:104px;filter:drop-shadow(0 6px 10px rgba(31,42,55,.18))}
+  .duo .girl .name{font-size:11.5px;font-weight:800;color:var(--mut);margin-top:-4px}
+  @keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}
+  @keyframes pop{0%{transform:scale(1)}40%{transform:scale(1.09) rotate(-2deg)}100%{transform:scale(1)}}
+  @keyframes shake{0%,100%{transform:translateX(0)}25%{transform:translateX(-5px) rotate(-1.5deg)}75%{transform:translateX(5px) rotate(1.5deg)}}
+  .duo .girl .anim{animation:floaty 3s ease-in-out infinite}
+  .duo .girl.happy .anim,.duo .girl.worship .anim{animation:pop .55s ease}
+  .duo .girl.disdain .anim{animation:shake .45s ease}
+  .duo .card{background:#fff;color:#1f2a37;border:2px solid var(--line);border-radius:22px;padding:20px 18px 18px;box-shadow:0 4px 0 var(--line);text-align:center}
+  html[data-theme="dark"] .duo .card{background:#1b2a38;color:#eef3f8}
+  .duo .ask{font-size:12.5px;font-weight:800;letter-spacing:.12em;color:var(--mut)}
+  .duo .word{font-size:42px;font-weight:900;line-height:1.12;margin-top:6px;word-break:break-word}
+  .duo .phon{display:flex;justify-content:center;align-items:center;gap:10px;margin-top:7px;color:var(--mut);font-size:15.5px}
+  .duo .speak{border:2px solid var(--line);background:transparent;color:inherit;border-radius:99px;padding:4px 12px;font-size:12.5px;font-weight:800;cursor:pointer;box-shadow:0 2px 0 var(--line)}
+  .duo .speak:active{transform:translateY(2px);box-shadow:none}
+  .duo .opts{display:grid;grid-template-columns:1fr 1fr;gap:11px;margin-top:16px}
+  .duo .opt{border:2px solid var(--line);background:#fff;color:#1f2a37;border-radius:16px;padding:16px 8px;font-size:17px;font-weight:800;cursor:pointer;min-height:60px;box-shadow:0 4px 0 var(--line);transition:transform .07s ease,background .15s ease,border-color .15s ease}
+  html[data-theme="dark"] .duo .opt{background:#1b2a38;color:#eef3f8}
+  .duo .opt:active{transform:translateY(3px);box-shadow:0 1px 0 var(--line)}
+  .duo .opt.right{background:#d7ffb8;border-color:var(--green);color:#2f6b00;box-shadow:0 4px 0 var(--green-d)}
+  .duo .opt.wrong{background:#ffdfe0;border-color:var(--red);color:#a4133c;box-shadow:0 4px 0 #d33131}
+  .duo .opt.dim{opacity:.5}
+  .duo .girl.proud .anim{animation:proudSway 1.6s ease-in-out infinite}
+  @keyframes proudSway{0%,100%{transform:rotate(-2deg) translateY(0)}50%{transform:rotate(2.5deg) translateY(-3px)}}
+  .duo .actions{display:flex;gap:8px;margin-top:14px}
+  .duo .actions button{flex:1;border:2px solid var(--line);background:#fff;color:var(--mut);font-size:14px;font-weight:900;border-radius:14px;padding:10px 4px;cursor:pointer;box-shadow:0 3px 0 var(--line)}
+  .duo .actions button:active{transform:translateY(2px);box-shadow:0 1px 0 var(--line)}
+  .duo .actions button:disabled{opacity:.38;cursor:default}
+  .duo .actions .endb{color:#e03131}
+  .duo .unknown{display:block;margin:14px auto 0;border:0;background:transparent;color:var(--mut);font-size:14.5px;font-weight:800;cursor:pointer;padding:6px 14px}
+  .duo .foot{display:flex;justify-content:space-between;align-items:center;margin-top:12px;font-size:13.5px;color:var(--mut);font-weight:700}
+  .duo .foot b{color:inherit;font-size:16px}
+  .duo .end{border:0;background:transparent;color:#e5484d;font-size:13.5px;font-weight:800;cursor:pointer;text-decoration:underline;padding:4px}
+  .duo .result{text-align:center}
+  .duo .result .girl{width:auto}
+  .duo .result .girl svg{width:132px;height:132px}
+  .duo .verdict{margin:10px auto 0;max-width:340px;background:#fff;color:#1f2a37;border:2px solid var(--line);border-radius:18px;padding:13px 16px;font-size:16px;font-weight:800;line-height:1.55;box-shadow:0 3px 0 var(--line)}
+  html[data-theme="dark"] .duo .verdict{background:#1b2a38;color:#eef3f8}
+  .duo .estlab{margin-top:16px;font-size:13px;font-weight:800;letter-spacing:.14em;color:var(--mut)}
+  .duo .est{font-size:58px;font-weight:900;line-height:1.05;color:var(--green-d)}
+  html[data-theme="dark"] .duo .est{color:#7ee82e}
+  .duo .grade{display:inline-block;margin-top:8px;background:var(--gold);color:#5c4300;border-radius:99px;padding:6px 16px;font-weight:900;font-size:15px;box-shadow:0 3px 0 #d9a400}
+  .duo .stats{display:flex;gap:10px;margin-top:18px}
+  .duo .stat{flex:1;border:2px solid var(--line);border-radius:16px;padding:11px 2px;background:rgba(255,255,255,.55)}
+  html[data-theme="dark"] .duo .stat{background:rgba(255,255,255,.05)}
+  .duo .stat .v{font-size:20px;font-weight:900}
+  .duo .stat .k{font-size:11.5px;color:var(--mut);font-weight:700;margin-top:2px}
+  .duo .cta{display:block;width:100%;margin-top:16px;border:0;border-radius:16px;padding:16px;font-size:17px;font-weight:900;cursor:pointer;background:var(--green);color:#fff;box-shadow:0 5px 0 var(--green-d);letter-spacing:.04em}
+  .duo .cta:active{transform:translateY(4px);box-shadow:0 1px 0 var(--green-d)}
+  .duo .cta.gold{background:var(--gold);color:#5c4300;box-shadow:0 5px 0 #d9a400}
+  .duo .ghost{display:block;width:100%;margin-top:11px;border:2px solid var(--line);border-radius:16px;padding:14px;font-size:15.5px;font-weight:900;cursor:pointer;background:transparent;color:inherit;box-shadow:0 4px 0 var(--line)}
+  .duo .ghost:active{transform:translateY(3px);box-shadow:0 1px 0 var(--line)}
+  .duo h3{margin:4px 0 10px;font-size:18px}
+  .duo .tabs{display:flex;background:rgba(122,134,153,.18);border-radius:99px;padding:4px;margin-bottom:12px}
+  .duo .tab{flex:1;border:0;background:transparent;color:var(--mut);border-radius:99px;padding:9px;font-size:14.5px;font-weight:900;cursor:pointer}
+  .duo .tab.on{background:var(--blue);color:#fff;box-shadow:0 2px 6px rgba(28,176,246,.45)}
+  .duo .row{display:flex;align-items:center;gap:10px;padding:11px 4px;border-bottom:1.5px solid var(--line);font-size:14.5px}
+  .duo .row:last-child{border-bottom:0}
+  .duo .row .w{font-weight:900}
+  .duo .row .m{color:var(--mut);flex:1;line-height:1.45}
+  .duo .tag{font-size:11.5px;font-weight:900;padding:3px 9px;border-radius:99px}
+  .duo .tag.ok{color:#2f6b00;background:#d7ffb8}
+  .duo .tag.no{color:#a4133c;background:#ffdfe0}
+  .duo .rank{width:27px;height:27px;flex:0 0 auto;border-radius:50%;background:rgba(122,134,153,.2);display:flex;align-items:center;justify-content:center;font-weight:900;font-size:13px}
+  .duo .row.me{background:rgba(255,200,0,.2);border-radius:14px;padding-left:8px;padding-right:8px}
+  .duo .note{font-size:12px;color:var(--mut);margin-top:12px;line-height:1.55}
+</style>
+<div class="duo" id="duoApp"></div>
+<script>
+(function(){
+  var TIERS=[400,800,1400,2200,3200,4500,6000,8000];
+  var WORDS=[
+    [{w:"spring",p:"/sprɪŋ/",o:["春天","报纸","帽子","墙壁"],a:0,m:"春天；弹簧",e:"in spring 在春天"},
+     {w:"happy",p:"/ˈhæpi/",o:["饥饿的","开心的","忙碌的","安静的"],a:1,m:"开心的",e:"be happy with 对……满意"},
+     {w:"water",p:"/ˈwɔːtə/",o:["天气","作家","水","冬天"],a:2,m:"水",e:"drink water 喝水"},
+     {w:"book",p:"/bʊk/",o:["盒子","书","船","靴子"],a:1,m:"书",e:"read a book 读书"},
+     {w:"family",p:"/ˈfæməli/",o:["家庭","工厂","农场","朋友"],a:0,m:"家庭",e:"my family 我的家人"},
+     {w:"school",p:"/skuːl/",o:["商店","学校","街道","运动"],a:1,m:"学校",e:"go to school 去上学"}],
+    [{w:"journey",p:"/ˈdʒɜːni/",o:["旅行","日记","法官","果汁"],a:0,m:"旅行；旅程",e:"a long journey 一段长途旅行"},
+     {w:"borrow",p:"/ˈbɒrəʊ/",o:["借出","借入","埋葬","跟随"],a:1,m:"借入",e:"borrow sth from sb 向某人借东西"},
+     {w:"decide",p:"/dɪˈsaɪd/",o:["设计","描述","决定","发现"],a:2,m:"决定",e:"decide to do sth 决定做某事"},
+     {w:"healthy",p:"/ˈhelθi/",o:["富有的","健康的","沉重的","幸运的"],a:1,m:"健康的",e:"a healthy diet 健康的饮食"},
+     {w:"weather",p:"/ˈweðə/",o:["天气","冬天","水","作家"],a:0,m:"天气",e:"bad weather 坏天气"},
+     {w:"problem",p:"/ˈprɒbləm/",o:["项目","问题","产品","节目"],a:1,m:"问题",e:"solve a problem 解决问题"}],
+    [{w:"achieve",p:"/əˈtʃiːv/",o:["相信","实现；达到","接收","欺骗"],a:1,m:"实现；达到",e:"achieve a goal 实现目标"},
+     {w:"curious",p:"/ˈkjʊəriəs/",o:["认真的","好奇的","勇敢的","礼貌的"],a:1,m:"好奇的",e:"curious about 对……感到好奇"},
+     {w:"necessary",p:"/ˈnesəsəri/",o:["必要的","普通的","短暂的","明显的"],a:0,m:"必要的",e:"if necessary 如果有必要"},
+     {w:"environment",p:"/ɪnˈvaɪrənmənt/",o:["政府","实验","环境","娱乐"],a:2,m:"环境",e:"protect the environment 保护环境"},
+     {w:"develop",p:"/dɪˈveləp/",o:["发展；开发","决定","描述","递送"],a:0,m:"发展；开发",e:"develop a skill 培养一项技能"},
+     {w:"success",p:"/səkˈses/",o:["建议","成功","秘密","服务"],a:1,m:"成功",e:"a great success 巨大的成功"}],
+    [{w:"opportunity",p:"/ˌɒpəˈtjuːnəti/",o:["反对","机会","责任","社区"],a:1,m:"机会",e:"a great opportunity 一个大好机会"},
+     {w:"confident",p:"/ˈkɒnfɪdənt/",o:["困惑的","保密的","自信的","满意的"],a:2,m:"自信的",e:"confident about 对……有信心"},
+     {w:"efficient",p:"/ɪˈfɪʃnt/",o:["足够的","高效的","明显的","古老的"],a:1,m:"高效的",e:"an efficient way 一种高效的方法"},
+     {w:"avoid",p:"/əˈvɔɪd/",o:["避免","允许","吸引","承认"],a:0,m:"避免",e:"avoid doing sth 避免做某事"},
+     {w:"challenge",p:"/ˈtʃælɪndʒ/",o:["机会","挑战","改变","频道"],a:1,m:"挑战",e:"face a challenge 面对挑战"},
+     {w:"community",p:"/kəˈmjuːnəti/",o:["公司","交流","社区","比赛"],a:2,m:"社区",e:"the local community 当地社区"}],
+    [{w:"reluctant",p:"/rɪˈlʌktənt/",o:["相关的","不情愿的","可靠的","最近的"],a:1,m:"不情愿的",e:"reluctant to do sth 不情愿做某事"},
+     {w:"substantial",p:"/səbˈstænʃl/",o:["表面的","大量的；可观的","暂时的","偶然的"],a:1,m:"大量的；可观的",e:"a substantial amount 相当大的数量"},
+     {w:"negotiate",p:"/nɪˈɡəʊʃieɪt/",o:["忽视","谈判；协商","否定","导航"],a:1,m:"谈判；协商",e:"negotiate with sb 与某人谈判"},
+     {w:"obvious",p:"/ˈɒbviəs/",o:["明显的","之前的","义务的","客观的"],a:0,m:"明显的",e:"an obvious mistake 一个明显的错误"},
+     {w:"approach",p:"/əˈprəʊtʃ/",o:["方法；接近","批准","出现","申请"],a:0,m:"方法；接近",e:"a new approach 一种新方法"},
+     {w:"maintain",p:"/meɪnˈteɪn/",o:["包含","保持；维护","提到","测量"],a:1,m:"保持；维护",e:"maintain balance 保持平衡"}],
+    [{w:"inevitable",p:"/ɪnˈevɪtəbl/",o:["不可避免的","看不见的","无价的","不稳定的"],a:0,m:"不可避免的",e:"Change is inevitable. 变化不可避免。"},
+     {w:"ambiguous",p:"/æmˈbɪɡjuəs/",o:["有雄心的","含糊不清的","周围的","古代的"],a:1,m:"含糊不清的",e:"an ambiguous answer 一个模棱两可的回答"},
+     {w:"comprehensive",p:"/ˌkɒmprɪˈhensɪv/",o:["有竞争力的","全面的","复杂的","保密的"],a:1,m:"全面的",e:"a comprehensive plan 一个全面的计划"},
+     {w:"fragile",p:"/ˈfrædʒaɪl/",o:["芬芳的","脆弱的；易碎的","频繁的","坦率的"],a:1,m:"脆弱的；易碎的",e:"fragile goods 易碎物品"},
+     {w:"contribute",p:"/kənˈtrɪbjuːt/",o:["控制","贡献；促成","继续","比较"],a:1,m:"贡献；促成",e:"contribute to 有助于"},
+     {w:"significant",p:"/sɪɡˈnɪfɪkənt/",o:["重要的；显著的","相似的","单一的","信号"],a:0,m:"重要的；显著的",e:"a significant change 显著的变化"}],
+    [{w:"meticulous",p:"/məˈtɪkjələs/",o:["一丝不苟的","神秘的","巨大的","机械的"],a:0,m:"一丝不苟的",e:"meticulous work 精细缜密的工作"},
+     {w:"scrutinize",p:"/ˈskruːtənaɪz/",o:["仔细检查","涂抹","惊吓","节省"],a:0,m:"仔细检查",e:"scrutinize the data 仔细审查数据"},
+     {w:"resilient",p:"/rɪˈzɪliənt/",o:["抗拒的","有韧性的；能恢复的","保留的","居住的"],a:1,m:"有韧性的；能恢复的",e:"a resilient economy 有韧性的经济"},
+     {w:"allocate",p:"/ˈæləkeɪt/",o:["分配","定位","允许","积累"],a:0,m:"分配",e:"allocate resources 分配资源"},
+     {w:"perspective",p:"/pəˈspektɪv/",o:["观点；视角","前景","百分比","永久的"],a:0,m:"观点；视角",e:"from my perspective 从我的角度看"},
+     {w:"phenomenon",p:"/fɪˈnɒmɪnən/",o:["哲学","现象","照片","阶段"],a:1,m:"现象",e:"a natural phenomenon 自然现象"}],
+    [{w:"ubiquitous",p:"/juːˈbɪkwɪtəs/",o:["独特的","无处不在的","模糊的","不确定的"],a:1,m:"无处不在的",e:"ubiquitous smartphones 无处不在的智能手机"},
+     {w:"serendipity",p:"/ˌserənˈdɪpəti/",o:["宁静","意外发现珍宝的运气","严肃","奴役"],a:1,m:"意外发现珍宝的运气",e:"pure serendipity 纯属机缘巧合"},
+     {w:"juxtapose",p:"/ˌdʒʌkstəˈpəʊz/",o:["并置；并列对比","推迟","证明","加入"],a:0,m:"并置；并列对比",e:"juxtapose two images 把两幅图并列对比"},
+     {w:"quintessential",p:"/ˌkwɪntɪˈsenʃl/",o:["基本的；典型的","安静的","数量的","有疑问的"],a:0,m:"基本的；典型的",e:"the quintessential example 最典型的例子"},
+     {w:"ephemeral",p:"/ɪˈfemərəl/",o:["永恒的","短暂的","表面的","有效的"],a:1,m:"短暂的",e:"ephemeral beauty 转瞬即逝的美"},
+     {w:"paradox",p:"/ˈpærədɒks/",o:["天堂","悖论","段落","平行线"],a:1,m:"悖论",e:"a strange paradox 一个奇怪的悖论"}]
+  ];
+  var TOTAL=10;
+
+  var LINES={
+    praiseLow:[
+      "哼，{word}都答对了……别得意，这种词答错才奇怪吧。",
+      "啧，送分题没翻车。怎么，还等我给你鼓掌吗？",
+      "对了对了。基础题而已，尾巴别翘到天上去。",
+      "哟，{word}认识啊。我还以为你只认识 abandon 呢。",
+      "嗯……算你过关。才、才不是在夸你，只是陈述事实。",
+      "答对了。但这种难度，我闭着眼睛都能选，好吗？",
+      "行吧行吧，这一分赏你的。下一题可没这么好混了。",
+      "哼，运气不错嘛。是不是刚才偷偷瞄我表情了？",
+      "对。别笑，笑得跟中了五百万似的，就一个{word}而已。",
+      "勉强及格。记住你现在得意的样子，等会儿别哭。"
+    ],
+    praiseMid:[
+      "哎？{word}你居然认识……咳，我是说，还不错嘛。",
+      "答对了！我收回刚才看你的眼神——收回一半。",
+      "可以啊，有点东西。刚才谁说自己词汇量拉完了？",
+      "哼，虽然很不想承认，但是……你做得还不错嘛。",
+      "对了对了！别停，趁手热，下一题继续给我冲。",
+      "啧，这题都拿下了？看来你平时没少偷偷背词啊。",
+      "不错不错，这个词你居然真的认识，不像蒙的。",
+      "好嘛好嘛，算你厉害。……就这一次，别飘。",
+      "答对！我、我才没有替你高兴呢，只是题目太简单了。",
+      "哟呵，{word}都难不倒你。开始有点意思了啊。"
+    ],
+    praiseHigh:[
+      "等一下，{word}你都认识？！你、你是不是背过词表？",
+      "这题都对？！哼……看来我小看你了，就一点点。",
+      "哇——咳咳，我是说，答对了。别、别看我，我没脸红。",
+      "{word}这种词都能拿下，你平时到底在偷偷学什么啊？",
+      "对了！天哪，我刚才都替你捏了把汗……才不是担心你！",
+      "哼哼，不愧是我看中的对手。这题对得漂亮！",
+      "你、你居然真的会？！好吧好吧，我承认，你有点强。",
+      "答对了答对了！这种难度都行，你藏得挺深啊你。"
+    ],
+    worship:[
+      "连对{streak}题了？！你是不是把词典吃下去了！",
+      "我天……{streak}连对。你来这儿是来降维打击的吧？",
+      "崇拜了崇拜了，这题都能拿下？你到底什么水平啊！",
+      "别、别停！就这个势头，我倒要看看你能飞多高！",
+      "你这词汇量，我开始有点配不上你了……哼，才怪。",
+      "连对{streak}题，我宣布：你是我带过最离谱的一届。",
+      "哇哇哇，又对了！你闪耀一下，我眩晕一辈子……咳，夸张了。",
+      "这、这就是强者的世界吗？我都有点不敢毒舌你了。"
+    ],
+    comeback:[
+      "哎？刚才还错得离谱，这题又对了？你故意逗我玩呢？",
+      "哼，总算对了一题。再错下去我都要替你尴尬了。",
+      "对了！看吧，认真起来你还是能行的嘛，笨蛋。",
+      "啧，诈尸了？刚才那几题我都准备给你念悼词了。",
+      "好嘛，爬回来了。别再掉下去了，我捞你很累的。"
+    ],
+    roastLow:[
+      "哈？{word}都不会？回去吧孩子，九漏鱼适合从一年级开学。",
+      "错得这么干脆，我都不好意思骂你了……不，我好意思。",
+      "你这词汇量，从夯到拉，属于是拉完了。真的，拉完了。",
+      "蒙的吧？蒙都蒙不对，运气和实力双双离线了属于是。",
+      "这个词你都不认识，刚才的自信是谁给的？梁静茹吗？",
+      "啧，{word}啊，{word}！这词你都不认识，平时拿什么看说明书？",
+      "我天，你这答案选得，跟闭着眼睛按的一样。……你闭眼了？",
+      "就这？就这就这？我奶奶来答都比你强，她还不会英语。",
+      "哼，果然。你的词汇量和你的自信，成反比。",
+      "错了。别看我，看我也没用，答案又不写我脸上。"
+    ],
+    roastStreak:[
+      "连错{wrong}题了！！你是在用脚答题吗？啊？",
+      "停停停，你先深呼吸。连错{wrong}题，我血压都上来了。",
+      "我服了，真的。{wrong}连错，你是来砸我场子的吧？",
+      "笨蛋笨蛋大笨蛋！连错{wrong}题，你脑子是放假了吗？",
+      "再错下去，我就要把你挂在耻辱墙上了。认真的。",
+      "哼，我算是看出来了，你不是不会，你是根本没在看题。"
+    ],
+    softHigh:[
+      "这个不会……正常。刚才装得挺像那么回事，差点骗过我。",
+      "难为你了，{word}确实不做人。记下来，下次别错，听见没？",
+      "不会就学嘛。这词记住了就是你的了，我盯着你记。",
+      "哼，这题错了不丢人。丢人的是错了还不记，懂吗？",
+      "哎，这题确实难。我、我也不是每次都对……就偶尔。",
+      "没关系没关系——咳，我是说，下一题给我打起精神来。"
+    ],
+    honestLow:[
+      "诚实是好事，但诚实不能当词汇量用啊，笨蛋。",
+      "点“不认识”倒是挺果断，果断地暴露了你的水平。",
+      "行，至少没乱蒙。记住它，下次见面别装陌生人。",
+      "不认识？{word}都不认识？……好吧好吧，我教你，记好了。",
+      "哼，认输认得挺快。输可以，输完得学，听见没有？"
+    ],
+    honestHigh:[
+      "不认识就说不认识，这点倒是比乱蒙强。记下来。",
+      "嗯，{word}确实生僻。不会不丢人，装会才丢人。",
+      "行，这题放你一马。把释义看完，别划走。",
+      "哼，诚实的小孩有糖吃。这词我讲给你听，认真点。"
+    ]
+  };
+  function pickLine(cat,s,item){
+    var arr=LINES[cat],used=s.usedLines||[];
+    var start=(s.history.length*3+s.round*5+item.w.length)%arr.length;
+    for(var k=0;k<arr.length;k++){
+      var idx=(start+k)%arr.length,key=cat+":"+idx;
+      if(used.indexOf(key)<0){used.push(key);s.usedLines=used;return arr[idx];}
+    }
+    return arr[start];
+  }
+  function fillLine(tpl,s,item,wrong){
+    return tpl.replace(/\{word\}/g,item.w).replace(/\{streak\}/g,s.streak).replace(/\{wrong\}/g,wrong);
+  }
+
+  var defaults={screen:"quiz",round:0,q:0,tier:1,cur:"1-0",chosen:null,streak:0,maxStreak:0,score:0,history:[],usedLines:[],mood:"calm",bubble:"来，第一个词。别让我失望。",sub:"答对升档，答错降档，10 题测完",tag:"考官开场",tab:"nation"};
+  var state=window.hatchWidget.getState(defaults);
+  if(!state||!state.cur)state=JSON.parse(JSON.stringify(defaults));
+  var app=document.getElementById("duoApp");
+  var timerKey="";
+
+  function wordOf(id){var p=id.split("-");return WORDS[+p[0]][+p[1]];}
+  function displayTier(){
+    if(state.chosen===null)return state.tier;
+    var last=state.history[state.history.length-1];
+    return Math.max(0,Math.min(TIERS.length-1,state.tier+(last.ok?1:-1)));
+  }
+  function estimate(){
+    if(!state.history.length)return TIERS[state.tier];
+    var ability=800;
+    state.history.forEach(function(h){
+      var tier=+h.id.split("-")[0];
+      var target=TIERS[tier]*(h.ok?1.35:0.6);
+      ability+=(target-ability)*0.3;
+    });
+    var v=0.7*ability+0.3*TIERS[displayTier()];
+    return Math.max(300,Math.min(9000,Math.round(v/100)*100));
+  }
+  function gradeOf(v){
+    if(v<700)return{g:"小学三年级水平",mood:"disdain",say:"从夯到拉，你属于是拉完了。回去吧孩子，九漏鱼适合从一年级开学。"};
+    if(v<1200)return{g:"小学六年级水平",mood:"disdain",say:"就这？小学毕业证怕不是靠体育分凑的。回去把基础词背完再来。"};
+    if(v<2000)return{g:"初中水平",mood:"calm",say:"初中词汇量，够点外卖，不够看说明书。别躺了，往上爬。"};
+    if(v<3000)return{g:"高中水平",mood:"calm",say:"只是给你点高中词汇，应该配不上你的水平吧？再飞一次证明给我看。"};
+    if(v<3800)return{g:"勉强四级",mood:"happy",say:"四级门口徘徊型选手。差一口气，背一个月就能踹开门。"};
+    if(v<4800)return{g:"四级稳过 · 六级门口",mood:"happy",say:"可以啊，四级稳了。六级在门口看着你，你倒是进去啊。"};
+    if(v<6000)return{g:"六级水平",mood:"worship",say:"六级水平实锤。我刚才的毒舌，收回一半。另一半留着激励你。"};
+    if(v<7500)return{g:"考研 / 雅思预备",mood:"worship",say:"这词汇量去考研都够用了。你来这儿，是来降维打击的吧？"};
+    return{g:"词海大佬",mood:"worship",say:"大佬，请收下我的膝盖。词典见了你都得喊一声前辈。"};
+  }
+  function girl(mood){
+    var eyes,mouth,brows,blush=.55,spark="",headTilt=0;
+    if(mood==="proud"){
+      eyes='<path d="M33 64q6.5 5.4 13 0M57 64q6.5 5.4 13 0" stroke="#4a3220" stroke-width="3.6" fill="none" stroke-linecap="round"/><path d="M35 67.2l-2.6 2.8M68 67.2l2.6 2.8" stroke="#4a3220" stroke-width="2.2" stroke-linecap="round"/>';
+      mouth='<path d="M42 85q4.5 4 9 0q4.5 4 9 0" stroke="#a4133c" stroke-width="3.1" fill="none" stroke-linecap="round"/>';
+      brows='<path d="M33 53q6.5-3.4 13-.6M57 52.4q6.5-2.8 13 .6" stroke="#8a6d3b" stroke-width="2.8" fill="none" stroke-linecap="round"/>';
+      blush=1;headTilt=6;
+      spark='<path d="M16 26l1.6 4.6 4.6 1.6-4.6 1.6L16 38.4l-1.6-4.6-4.6-1.6 4.6-1.6zM106 44l1.3 3.8 3.8 1.3-3.8 1.3-1.3 3.8-1.3-3.8-3.8-1.3 3.8-1.3z" fill="#ffd166"/>';
+    }else if(mood==="worship"){
+      eyes='<path d="M43 58l2.7 5.6 6.1.9-4.4 4.3 1 6.1-5.4-2.9-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z" fill="#ffc800" stroke="#e0a800" stroke-width="1.1"/><path d="M77 58l2.7 5.6 6.1.9-4.4 4.3 1 6.1-5.4-2.9-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z" fill="#ffc800" stroke="#e0a800" stroke-width="1.1"/>';
+      mouth='<path d="M53 84q7 7.5 14 0q-1.6 8.4-7 8.4t-7-8.4z" fill="#a4133c"/><path d="M56 89.4q4 2.6 8 0" stroke="#ff8fab" stroke-width="2.6" fill="none" stroke-linecap="round"/>';
+      brows='<path d="M41 51q6-4.4 12-1.2M67 49.8q6-3.2 12 1.2" stroke="#8a6d3b" stroke-width="2.7" fill="none" stroke-linecap="round"/>';
+      blush=.95;headTilt=-2;
+      spark='<path d="M14 30l1.8 5 5 1.8-5 1.8L14 43.6l-1.8-5-5-1.8 5-1.8zM104 16l1.5 4.2 4.2 1.5-4.2 1.5L104 27.4l-1.5-4.2-4.2-1.5 4.2-1.5zM108 58l1.2 3.4 3.4 1.2-3.4 1.2-1.2 3.4-1.2-3.4-3.4-1.2 3.4-1.2z" fill="#ffd166"/>';
+    }else if(mood==="happy"){
+      eyes='<path d="M40 59q6.5-5 13 0M67 59q6.5-5 13 0" stroke="#4a3220" stroke-width="2.7" fill="none" stroke-linecap="round"/><ellipse cx="46.5" cy="64" rx="4.8" ry="6.8" fill="#5b3a1e"/><ellipse cx="73.5" cy="64" rx="4.8" ry="6.8" fill="#5b3a1e"/><ellipse cx="46.5" cy="66.4" rx="2.6" ry="3.6" fill="#8a5a2b"/><ellipse cx="73.5" cy="66.4" rx="2.6" ry="3.6" fill="#8a5a2b"/><circle cx="48.2" cy="60.8" r="1.8" fill="#fff"/><circle cx="75.2" cy="60.8" r="1.8" fill="#fff"/><circle cx="44.6" cy="67.6" r="1" fill="#fff" opacity=".85"/><circle cx="71.6" cy="67.6" r="1" fill="#fff" opacity=".85"/>';
+      mouth='<path d="M52 83q8 8.4 16 0" stroke="#a4133c" stroke-width="3.3" fill="none" stroke-linecap="round"/>';
+      brows='<path d="M41 52q6-3.2 12 0M67 52q6-3.2 12 0" stroke="#8a6d3b" stroke-width="2.7" fill="none" stroke-linecap="round"/>';
+      blush=.85;headTilt=1.5;
+    }else if(mood==="disdain"){
+      eyes='<path d="M39.5 65q7 5.4 14 0M66.5 65q7 5.4 14 0" stroke="#4a3220" stroke-width="3.6" fill="none" stroke-linecap="round"/><path d="M41.5 68.2l-2.6 2.8M78.5 68.2l2.6 2.8M46 69.4l-.8 3.2M74 69.4l.8 3.2" stroke="#4a3220" stroke-width="2.2" stroke-linecap="round"/>';
+      mouth='<path d="M54.5 87q5.4-3.6 11 .4" stroke="#a4133c" stroke-width="3.1" fill="none" stroke-linecap="round"/>';
+      brows='<path d="M40 54l13.4 3.6M80 54l-13.4 3.6" stroke="#8a6d3b" stroke-width="2.9" stroke-linecap="round"/>';
+      blush=1;headTilt=3;
+    }else{
+      eyes='<path d="M40.5 60.5q6-3.6 12 0M67.5 60.5q6-3.6 12 0" stroke="#4a3220" stroke-width="2.9" fill="none" stroke-linecap="round"/><ellipse cx="48.6" cy="64.6" rx="3.8" ry="5" fill="#5b3a1e"/><ellipse cx="75.6" cy="64.6" rx="3.8" ry="5" fill="#5b3a1e"/><circle cx="49.9" cy="62.6" r="1.3" fill="#fff"/><circle cx="76.9" cy="62.6" r="1.3" fill="#fff"/>';
+      mouth='<path d="M55 86q5 2.8 10 0" stroke="#a4133c" stroke-width="2.9" fill="none" stroke-linecap="round"/>';
+      brows='<path d="M41 53q6-2.6 12 0M67 53q6-2.6 12 0" stroke="#8a6d3b" stroke-width="2.6" fill="none" stroke-linecap="round"/>';
+      blush=.65;headTilt=2;
+    }
+    return '<div class="girl '+mood+'"><div class="anim"><svg viewBox="0 0 120 120">'
+      +'<defs><linearGradient id="hairG" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f9e7ae"/><stop offset=".45" stop-color="#f0d586"/><stop offset=".8" stop-color="#dfba63"/><stop offset="1" stop-color="#cda44e"/></linearGradient>'
+      +'<linearGradient id="hairD" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e8c97a"/><stop offset="1" stop-color="#bd943f"/></linearGradient>'
+      +'<radialGradient id="skinG" cx=".5" cy=".38" r=".85"><stop offset="0" stop-color="#fff4e6"/><stop offset=".7" stop-color="#ffe3cb"/><stop offset="1" stop-color="#ffd3ae"/></radialGradient>'
+      +'<linearGradient id="dressG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#dec7a8"/><stop offset="1" stop-color="#b2946f"/></linearGradient>'
+      +'<radialGradient id="blushG" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ff9eb5" stop-opacity=".95"/><stop offset="1" stop-color="#ff9eb5" stop-opacity="0"/></radialGradient></defs>'
+      +'<circle cx="60" cy="58" r="54" fill="#fff3d6" opacity=".55"/>'
+      +spark
+      +'<g transform="rotate('+headTilt+' 60 62)">'
+      +'<path d="M90 32c15 5 24 23 22.6 47-1.2 21-8.6 35.4-19.6 43.6 4.6-16.6 4.4-31.6.2-46.4-3.4-12.4-7.8-21-14.4-27.4z" fill="url(#hairD)"/>'
+      +'<path d="M97 42c9 13.4 11.4 33.4 6 57M88 38c11 15 14.4 36.4 9 61M102 58c3.4 14 2.4 30-3 44" stroke="#b98f3e" stroke-width="2.1" fill="none" opacity=".6"/>'
+      +'<path d="M95 40c7 10 10 24 9 40" stroke="#fff0c2" stroke-width="3" fill="none" stroke-linecap="round" opacity=".8"/>'
+      +'<path d="M60 6C35 6 20.4 25.4 21.6 53c.8 18 4.4 31.6 11 42.4l8.4-4.2c-3.2-9.4-4.2-18.8-4.2-28.2h46.4c0 9.4-1 18.8-4.2 28.2l8.4 4.2C94 84.6 97.6 71 98.4 53 99.6 25.4 85 6 60 6z" fill="url(#hairG)"/>'
+      +'<path d="M28 34c4-12 13-20 25-22M26 52c.4 14 3 26 8 36" stroke="#c9a44e" stroke-width="2" fill="none" opacity=".55"/>'
+      +'<path d="M60 92c-4 0-8-.8-11.4-2.4 3 4.4 6.8 6.6 11.4 6.6s8.4-2.2 11.4-6.6C68 91.2 64 92 60 92z" fill="#f3c49b"/>'
+      +'<path d="M60 94.6c-16 0-27.4-14.4-27.4-34C32.6 40 44.6 26 60 26s27.4 14 27.4 34.6c0 19.6-11.4 34-27.4 34z" fill="url(#skinG)"/>'
+      +'<ellipse cx="32.4" cy="65" rx="5.2" ry="7.4" fill="#ffd9bd"/><ellipse cx="87.6" cy="65" rx="5.2" ry="7.4" fill="#ffd9bd"/>'
+      +'<path d="M33.6 62q2.4 3 0 6.4M86.4 62q-2.4 3 0 6.4" stroke="#e0a583" stroke-width="1.7" fill="none"/>'
+      +'<path d="M31 57C29 29.4 43.4 13.6 60 13.6S91 29.4 89 57c-4.4-16-10.6-25.4-21.4-29.6 3.2 5.2 4.4 9.4 4.4 13.6-6.4-9.6-15-13.8-25.6-12.6C36.8 29.6 30.4 37.2 31 57z" fill="url(#hairG)"/>'
+      +'<path d="M37 32c6.4-9.6 16-15 26.6-15.4M45.4 23.4c7.4-4.2 16-5.4 24.4-2.4M34 44c2.4-7 6.4-12.6 12-16.6" stroke="#fff6d8" stroke-width="3.6" fill="none" stroke-linecap="round" opacity=".92"/>'
+      +'<path d="M31 57c-1 14.6 1.2 27.4 6.4 37.8l6.4-3.2c-3.2-10.4-4.2-20.8-3.2-31.2zM89 57c1 14.6-1.2 27.4-6.4 37.8l-6.4-3.2c3.2-10.4 4.2-20.8 3.2-31.2z" fill="url(#hairG)"/>'
+      +'<path d="M34.6 66c.4 9.4 2 17.8 5 25M85.4 66c-.4 9.4-2 17.8-5 25" stroke="#c9a44e" stroke-width="1.9" fill="none" opacity=".6"/>'
+      +'<path d="M77 39.4l15.4 13.2M92.4 39.4L77 52.6" stroke="#3a2f28" stroke-width="3.6" stroke-linecap="round"/>'
+      +'<circle cx="93.6" cy="50" r="4.8" fill="#3a2f28"/><circle cx="92.2" cy="48.4" r="1.4" fill="#6b5a4a"/>'
+      +brows+eyes
+      +'<ellipse cx="39" cy="76" rx="9" ry="5.6" fill="url(#blushG)" opacity="'+blush+'"/><ellipse cx="81" cy="76" rx="9" ry="5.6" fill="url(#blushG)" opacity="'+blush+'"/>'
+      +'<path d="M59 73.4q2.2 2.6 0 4.4" stroke="#e0a583" stroke-width="1.9" fill="none" stroke-linecap="round"/>'
+      +mouth
+      +'</g>'
+      +'<path d="M32 120c2.4-13 13-20.6 28-20.6s25.6 7.6 28 20.6z" fill="url(#dressG)"/>'
+      +'<path d="M37 105.4L60 118.4l23-13-6.6-7.6L60 106.6 43.6 97.8z" fill="#fff"/>'
+      +'<path d="M40.4 103.4L60 114.4l19.6-11" stroke="#2e3a52" stroke-width="2.8" fill="none"/>'
+      +'<path d="M52 99.4h16l-8 7z" fill="#ffe3cb"/>'
+      +'</svg></div><div class="name">小词 · 傲娇考官</div></div>';
+  }
+  function header(){
+    var pct=Math.round(state.history.length/TOTAL*100);
+    return '<div class="top"><div class="logo">词海<span>跃迁</span></div><div class="chip">'
+      +'<span class="pill">连对 '+state.streak+'</span>'
+      +'<span class="pill blue">预估 '+estimate().toLocaleString()+' 词</span></div></div>'
+      +'<div class="prog"><div class="track"><div class="fill" style="width:'+pct+'%"></div></div><div class="pct">'+pct+'%</div></div>';
+  }
+  function renderQuiz(){
+    var item=wordOf(state.cur),answered=state.chosen!==null;
+    var opts=item.o.map(function(t,i){
+      var cls="opt";
+      if(answered){
+        if(i===item.a)cls+=" right";
+        else if(i===state.chosen)cls+=" wrong";
+        else cls+=" dim";
+      }
+      return '<button class="'+cls+'" data-act="choose" data-i="'+i+'" '+(answered?"disabled":"")+'>'+t+'</button>';
+    }).join("");
+    app.innerHTML='<div class="pad">'+header()
+      +'<div class="stage"><div class="bubble">'+(state.tag?'<span class="tag2">'+state.tag+'</span><br>':"")+state.bubble+(state.sub?'<span class="small">'+state.sub+'</span>':"")+'</div>'+girl(state.mood)+'</div>'
+      +'<div class="card"><div class="ask">这个词是什么意思？ · 第 '+(state.q+1)+' / '+TOTAL+' 题</div>'
+      +'<div class="word">'+item.w+'</div>'
+      +'<div class="phon"><span>'+item.p+'</span><button class="speak" data-act="speak">听发音</button></div>'
+      +'<div class="opts">'+opts+'</div>'
+      +'<div class="actions">'
+      +'<button data-act="prev" '+((state.history.length&&!answered)?"":"disabled")+'>上一题</button>'
+      +'<button data-act="unknown" '+(answered?"disabled":"")+'>不认识</button>'
+      +'<button class="endb" data-act="end">提前结束</button></div>'
+      +'</div>'
+      +'<div class="foot"><span>预估词汇量 <b>'+estimate().toLocaleString()+'</b> · 完成度 '+Math.round(state.history.length/TOTAL*100)+'%</span></div></div>';
+    if(answered){
+      var key=state.round+"-"+state.q+"-"+state.history.length;
+      if(timerKey!==key){
+        timerKey=key;
+        var last=state.history[state.history.length-1];
+        setTimeout(function(){advance();},last.ok?850:1050);
+      }
+    }
+  }
+
+  function renderPrev(){
+    var h=state.history[state.history.length-1];
+    if(!h){renderQuiz();return;}
+    var item=wordOf(h.id);
+    var opts=item.o.map(function(t,i){
+      var cls="opt";
+      if(i===item.a)cls+=" right";
+      else if(i===h.chosen)cls+=" wrong";
+      else cls+=" dim";
+      return '<button class="'+cls+'" disabled>'+t+(i===item.a?" ✓":(i===h.chosen?" ✗":""))+'</button>';
+    }).join("");
+    var your=h.chosen===-2?"你点了「不认识」":("你选了「"+item.o[h.chosen]+"」");
+    app.innerHTML='<div class="pad">'+header()
+      +'<div class="stage"><div class="bubble"><span class="tag2">回看上一题 · '+item.w+'</span><br>'+state.bubble
+      +'<span class="small">'+item.w+' = '+item.m+' · '+item.e+'</span></div>'+girl(state.mood)+'</div>'
+      +'<div class="card"><div class="ask">上一题回看 · '+(h.ok?"答对了":"答错了")+'（只能看，不能改）</div>'
+      +'<div class="word">'+item.w+'</div>'
+      +'<div class="phon"><span>'+item.p+'</span></div>'
+      +'<div class="opts">'+opts+'</div>'
+      +'<div class="note" style="text-align:center">'+your+'，正确答案是「'+item.o[item.a]+'」</div>'
+      +'<div class="actions"><button data-act="backQuiz">回到当前题</button>'
+      +'<button class="endb" data-act="end">提前结束</button></div>'
+      +'</div></div>';
+  }
+  function renderResult(){
+    var est=estimate(),gr=gradeOf(est);
+    var ok=state.history.filter(function(h){return h.ok;}).length;
+    var early=state.history.length<TOTAL;
+    app.innerHTML='<div class="pad">'+header()
+      +'<div class="result">'+girl(ok>=8?"proud":gr.mood)
+      +(state.history.length?'<div class="note" style="text-align:center">最后一题点评：'+state.bubble+'</div>':"")
+      +'<div class="verdict">'+(early?"怎么能半途而废呢？才答了 "+state.history.length+" 个词，哪能测准。":"")+gr.say+'</div>'
+      +'<div class="estlab">预估词汇量</div><div class="est">'+est.toLocaleString()+'</div>'
+      +'<div><span class="grade">'+gr.g+'</span></div>'
+      +'<div class="stats"><div class="stat"><div class="v">'+state.score+'</div><div class="k">综合分</div></div>'
+      +'<div class="stat"><div class="v">'+state.maxStreak+'</div><div class="k">最高连击</div></div>'
+      +'<div class="stat"><div class="v">'+ok+' / '+state.history.length+'</div><div class="k">答对题数</div></div></div>'
+      +'<button class="cta gold" data-act="board">查看总榜</button>'
+      +'<button class="ghost" data-act="analysis">单词解析</button>'
+      +'<button class="ghost" data-act="again">再飞一次</button>'
+      +'</div></div>';
+  }
+  function renderAnalysis(){
+    var rows=state.history.map(function(h){
+      var item=wordOf(h.id);
+      return '<div class="row"><span class="w">'+item.w+'</span><span class="m">'+item.m+'<br>'+item.e+'</span>'
+        +'<span class="tag '+(h.ok?"ok":"no")+'">'+(h.ok?"答对":(h.chosen===-2?"不认识":"答错"))+'</span></div>';
+    }).join("")||'<div class="note">还没答题呢，先回去飞一局。</div>';
+    app.innerHTML='<div class="pad">'+header()+'<h3>单词解析</h3>'+rows
+      +'<button class="cta" data-act="back">返回结算</button></div>';
+  }
+  function renderBoard(){
+    var est=estimate(),tab=state.tab||"nation";
+    var nation=[{n:"词海老船长",v:8200},{n:"四级已过线",v:6100},{n:"每天背50词",v:4700},{n:"你",v:est,me:true},{n:"刷到就是缘分",v:2600},{n:"abandon选手",v:900}];
+    var prov=[{n:"济南卷王",v:5600},{n:"青岛海边背词人",v:4300},{n:"你（山东）",v:est,me:true},{n:"菏泽夜读生",v:2100},{n:"临沂赶集侠",v:1200}];
+    var list=(tab==="nation"?nation:prov).slice().sort(function(a,b){return b.v-a.v;});
+    var rows=list.map(function(r,i){
+      return '<div class="row'+(r.me?" me":"")+'"><span class="rank">'+(i+1)+'</span><span class="w" style="flex:1">'+r.n+'</span><b>'+r.v.toLocaleString()+'</b></div>';
+    }).join("");
+    app.innerHTML='<div class="pad">'+header()+'<h3>总榜</h3>'
+      +'<div class="tabs"><button class="tab'+(tab==="nation"?" on":"")+'" data-act="tab" data-i="nation">全国个人榜</button>'
+      +'<button class="tab'+(tab==="prov"?" on":"")+'" data-act="tab" data-i="prov">省份榜</button></div>'
+      +rows
+      +'<div class="note">原型演示数据。正式版接抖音服务端实时排名，并做防刷分校验。</div>'
+      +'<button class="cta" data-act="back">返回结算</button></div>';
+  }
+  function render(){
+    if(state.screen==="result")renderResult();
+    else if(state.screen==="analysis")renderAnalysis();
+    else if(state.screen==="board")renderBoard();
+    else if(state.screen==="prev")renderPrev();
+    else renderQuiz();
+  }
+  function save(next){state=next;window.hatchWidget.setState(next);render();}
+  function pickNext(tier,history){
+    var used={};history.forEach(function(h){used[h.id]=1;});
+    var order=[tier,tier+1,tier-1,tier+2,tier-2,tier+3,tier-3,tier+4,tier-4];
+    for(var k=0;k<order.length;k++){
+      var t=order[k];if(t<0||t>=WORDS.length)continue;
+      for(var i=0;i<WORDS[t].length;i++){
+        var id=t+"-"+i;if(!used[id])return{id:id,tier:t};
+      }
+    }
+    return{id:"1-0",tier:1};
+  }
+  function advance(){
+    var s=JSON.parse(JSON.stringify(state));
+    if(s.screen!=="quiz"||s.chosen===null)return;
+    var last=s.history[s.history.length-1];
+    s.tier=Math.max(0,Math.min(TIERS.length-1,s.tier+(last.ok?1:-1)));
+    s.chosen=null;
+    if(s.history.length>=TOTAL){s.screen="result";save(s);return;}
+    var nx=pickNext(s.tier,s.history);
+    s.tier=nx.tier;s.cur=nx.id;s.q=s.history.length;
+    /* bubble/mood/sub intentionally kept: they are the evaluation of the previous word,
+       readable while the player looks at the new word. */
+    save(s);
+  }
+  function beep(ok){
+    try{
+      var ctx=beep.ctx||(beep.ctx=new (window.AudioContext||window.webkitAudioContext)());
+      var o=ctx.createOscillator(),g=ctx.createGain();
+      o.connect(g);g.connect(ctx.destination);
+      o.frequency.value=ok?880:220;o.type="sine";
+      g.gain.setValueAtTime(.12,ctx.currentTime);
+      g.gain.exponentialRampToValueAtTime(.001,ctx.currentTime+.22);
+      o.start();o.stop(ctx.currentTime+.24);
+    }catch(e){}
+  }
+  function answer(chosen){
+    var s=JSON.parse(JSON.stringify(state));
+    if(s.chosen!==null)return;
+    var item=wordOf(s.cur),ok=chosen===item.a;
+    s.chosen=chosen;
+    s.history.push({id:s.cur,ok:ok,chosen:chosen});
+    var wrongStreak=0;
+    for(var wi=s.history.length-1;wi>=0;wi--){if(!s.history[wi].ok)wrongStreak++;else break;}
+    var prevWrong=0;
+    for(var pi=s.history.length-2;pi>=0;pi--){if(!s.history[pi].ok)prevWrong++;else break;}
+    var cat,moodLabel;
+    if(ok){
+      s.streak+=1;s.maxStreak=Math.max(s.maxStreak,s.streak);
+      s.score+=100+s.tier*40+(s.streak-1)*25;
+      if(s.streak>=2){cat="worship";s.mood="proud";moodLabel="傲娇得意";}
+      else if(prevWrong>=2){cat="comeback";s.mood="happy";moodLabel="又气又喜";}
+      else if(s.tier>=5){cat="praiseHigh";s.mood="worship";moodLabel="震惊崇拜";}
+      else if(s.tier<=1){cat="praiseLow";s.mood="happy";moodLabel="阴阳怪气";}
+      else{cat="praiseMid";s.mood="happy";moodLabel="傲娇夸夸";}
+    }else{
+      s.streak=0;
+      if(chosen===-2&&s.tier<=2){cat="honestLow";s.mood="disdain";moodLabel="嫌弃";}
+      else if(chosen===-2){cat="honestHigh";s.mood="calm";moodLabel="难得温柔";}
+      else if(wrongStreak>=3){cat="roastStreak";s.mood="disdain";moodLabel="血压飙升";}
+      else if(s.tier<=2){cat="roastLow";s.mood="disdain";moodLabel="毒舌全开";}
+      else{cat="softHigh";s.mood="calm";moodLabel="嘴硬心软";}
+    }
+    s.bubble=fillLine(pickLine(cat,s,item),s,item,wrongStreak);
+    s.moodLabel=moodLabel;
+    s.tag="刚才那题 · "+item.w+" · "+moodLabel;s.sub=item.w+" = "+item.m+" · "+item.e;
+    beep(ok);
+    save(s);
+  }
+  app.addEventListener("click",function(ev){
+    var btn=ev.target.closest("[data-act]");if(!btn)return;
+    var act=btn.getAttribute("data-act");
+    var s=JSON.parse(JSON.stringify(state));
+    if(act==="speak"){
+      try{
+        var u=new SpeechSynthesisUtterance(wordOf(s.cur).w);
+        u.lang="en-US";u.rate=0.85;
+        window.speechSynthesis.cancel();window.speechSynthesis.speak(u);
+      }catch(e){}
+      return;
+    }
+    if(act==="choose"){answer(+btn.getAttribute("data-i"));return;}
+    if(act==="unknown"){answer(-2);return;}
+    if(act==="prev"){if(s.history.length&&s.chosen===null){s.screen="prev";save(s);}return;}
+    if(act==="backQuiz"){s.screen="quiz";save(s);return;}
+    if(act==="end"){s.screen="result";s.chosen=null;save(s);return;}
+    if(act==="again"){
+      var r=s.round+1;
+      timerKey="";
+      save({screen:"quiz",round:r,q:0,tier:1,cur:"1-"+(r%WORDS[1].length),chosen:null,streak:0,maxStreak:0,score:0,history:[],usedLines:[],mood:"calm",bubble:"又来了？这次别让我失望。",sub:"答对升档，答错降档，10 题测完",tag:"考官开场",tab:"nation"});
+      return;
+    }
+    if(act==="analysis"){s.screen="analysis";save(s);return;}
+    if(act==="board"){s.screen="board";save(s);return;}
+    if(act==="tab"){s.tab=btn.getAttribute("data-i");save(s);return;}
+    if(act==="back"){s.screen="result";save(s);return;}
+  });
+  window.addEventListener("hatch-widget-state",function(ev){
+    if(ev.detail&&ev.detail.state&&ev.detail.state.cur){state=ev.detail.state;render();}
+  });
+  render();
+})();
+</script>
+
+</body>
+</html>
